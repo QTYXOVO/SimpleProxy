@@ -1,0 +1,19 @@
+{
+  "name": "simpleproxy",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "SimpleProxy · 浏览器代理扩展（MV3）：一键切换系统代理与直连，只写浏览器代理配置，不代理任何流量",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
