@@ -1,6 +1,6 @@
 # SimpleProxy 隐私政策 / Privacy Policy
 
-最后更新：2026-12-22 · Last updated: 2026-12-22
+最后更新：2026-12-23 · Last updated: 2026-12-23
 
 ## 中文
 
@@ -54,7 +54,7 @@ SimpleProxy 不收集、不上传、不分享任何个人数据。它只在你�
 
 ### 联系方式
 
-如有疑问，请联系：`<在此填写你的支持邮箱>`
+如有疑问，请联系：ktr2074@gmail.com
 
 ## English
 
@@ -108,4 +108,4 @@ If this policy changes, the date at the top of this page will be updated and the
 
 ### Contact
 
-Questions? Contact: `<your support email here>`
+Questions? Contact: ktr2074@gmail.com
