@@ -3,6 +3,7 @@ node_modules/
 
 # 构建产物
 dist/
+artifacts/
 *.zip
 
 # 本地缓存与临时文件

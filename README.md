@@ -31,8 +31,15 @@ npm run build      # 产物输出到 dist/
 
 ```bash
 npm run dev        # watch 模式，改 HTML/CSS 需重启
+npm run package    # 打包 dist/ 为 artifacts/SimpleProxy-<版本>.zip
 npm test           # node --test 跑单元测试
 npm run typecheck  # tsc --noEmit
+```
+
+发布由 GitHub Actions 自动完成：给 `main` 打一个与 `manifest.json` 版本一致的标签（如 `v0.4.0`）并推送，会依次执行类型检查、单元测试、构建、打包，然后创建 Release 并上传 zip。
+
+```bash
+git tag v0.4.0 && git push origin v0.4.0
 ```
 
 ## 目录结构
